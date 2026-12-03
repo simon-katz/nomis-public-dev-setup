@@ -34,6 +34,8 @@
                             "out"
                             "out2"
                             "target"
+                            ".venv"
+                            "__pycache__/"
                             )
                           grep-find-ignored-directories)))
            (cl-remove-duplicates v :from-end t :test #'equal))))

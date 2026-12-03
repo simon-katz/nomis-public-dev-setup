@@ -25,7 +25,7 @@
                             "_no-commit_flycheck_*"
                             ;; Instead of adding stuff here, consider defining
                             ;; `nomis/grep/local-ignored-files` in a .dir-locals file.
-                            )
+                            "*.pyc ")
                           grep-find-ignored-files)))
            (cl-remove-duplicates v :from-end t :test #'equal))))
 
